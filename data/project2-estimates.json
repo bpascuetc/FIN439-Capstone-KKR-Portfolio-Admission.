@@ -1,0 +1,98 @@
+{
+  "estimates": {
+    "labels": [
+      "VTI",
+      "BND",
+      "SGOV"
+    ],
+    "returns": [
+      0.1313422939107574,
+      -0.0042278439966903615,
+      0.037150675334887535
+    ],
+    "volatilities": [
+      0.15937121072214694,
+      0.06454802609994725,
+      0.004988798940160169
+    ],
+    "correlations": [
+      [
+        1.0000000000000002,
+        0.6337114623208469,
+        0.17248091938706214
+      ],
+      [
+        0.6337114623208469,
+        1.0,
+        0.25858925824127804
+      ],
+      [
+        0.17248091938706214,
+        0.25858925824127804,
+        1.0000000000000002
+      ]
+    ],
+    "covariance": [
+      [
+        0.025399182807042966,
+        0.006519051326805703,
+        0.00013713456449149502
+      ],
+      [
+        0.006519051326805703,
+        0.004166447673399472,
+        8.327016928705237e-05
+      ],
+      [
+        0.00013713456449149502,
+        8.327016928705237e-05,
+        2.4888114865343233e-05
+      ]
+    ],
+    "observations": 60,
+    "price_start": "2021-09-30",
+    "price_end": "2026-09-30",
+    "estimate_label": "Historical estimate, not a forecast",
+    "price_rows": 61
+  },
+  "source": {
+    "sources": [
+      {
+        "ticker": "VTI",
+        "source": "https://finance.yahoo.com/quote/VTI/history/",
+        "field": "Adj Close",
+        "retrieved_utc": "2026-10-22T20:54:58.664158+00:00",
+        "method": "daily adjusted close, last available observation per calendar month; split/dividend-adjustment provider-defined"
+      },
+      {
+        "ticker": "BND",
+        "source": "https://finance.yahoo.com/quote/BND/history/",
+        "field": "Adj Close",
+        "retrieved_utc": "2026-10-22T20:54:58.991161+00:00",
+        "method": "daily adjusted close, last available observation per calendar month; split/dividend-adjustment provider-defined"
+      },
+      {
+        "ticker": "SGOV",
+        "source": "https://finance.yahoo.com/quote/SGOV/history/",
+        "field": "Adj Close",
+        "retrieved_utc": "2026-10-22T20:54:59.255810+00:00",
+        "method": "daily adjusted close, last available observation per calendar month; split/dividend-adjustment provider-defined"
+      }
+    ],
+    "start": "2021-09",
+    "end": "2026-09",
+    "price_rows": 61,
+    "sha256": "09da5fa8c6b32752eade302268f07b16049640f66d23e4040bb7efabb6881c3e"
+  },
+  "frozen_holdout": {
+    "training_cutoff": "2025-09-30",
+    "evaluation_end": "2026-09-30",
+    "weights": [
+      0.35,
+      0.0,
+      0.65
+    ],
+    "gross_compounded_return": 0.07856548190472856,
+    "months": 12
+  }
+}

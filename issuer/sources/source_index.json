@@ -1,0 +1,67 @@
+{
+  "K1": {
+    "title": "KKR FY2025 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491226000007/kkr-20251231.htm",
+    "as_of": "2025-12-31",
+    "published": "2026-02-27",
+    "local": "Lab10/2026-09-24/sources/KKR_2025_10-K.txt",
+    "locators": "printed pp.101\u2013103 management fees/expenses/catch-ups; 106\u2013109 FPAUM; 250 PP&E; 272/280 equity compensation; 281 segment-to-GAAP reconciliation"
+  },
+  "K2": {
+    "title": "KKR Q2 2026 earnings supplement",
+    "url": "https://ir.kkr.com/media/document/15a25fa9-8226-4da1-9ff3-027b9803d436/assets/KKR_Q226_Earnings_Release.pdf?disposition=inline",
+    "as_of": "2026-06-30",
+    "published": "2026-07-30",
+    "locators": "printed pp.30,33\u201336; PDF offsets differ; see archived September DCF report",
+    "status": "historical bridge retained; live issuer PDF inspected October 19"
+  },
+  "B1": {
+    "title": "Blackstone FY2025 earnings release",
+    "url": "https://www.blackstone.com/wp-content/uploads/sites/2/2026/01/Blackstone4Q25EarningsPressRelease.pdf",
+    "as_of": "2025-12-31",
+    "published": "2026-01-29",
+    "locators": "printed pp.4,17,24,31\u201333; PDF viewer indices 6,20,27,34\u201336",
+    "status": "issuer PDF inspected via web October 19; binary download failed certificate verification; source URL preserved"
+  },
+  "R1": {
+    "title": "U.S. Treasury dated par-yield observation, corroborating FRED",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+    "as_of": "2026-09-10",
+    "value_percent": 4.95,
+    "status": "Direct Treasury dated row and maturity header inspected Oct19; transcribed selected observations preserved; full CSV unavailable but observation independently corroborated",
+    "local": "asset_management/sources/treasury_2026-09-10_observation.json"
+  },
+  "BETA": {
+    "title": "Saved five-year monthly KKR beta regression",
+    "local": "KKR-research/beta-2026-09-22/KKR_beta.md",
+    "as_of": "2026-08-31",
+    "value": 1.793,
+    "status": "historical whole-equity beta; segment risk not independently estimated"
+  },
+  "PRICE": {
+    "title": "Frozen Lab08 September10 price/EPS record",
+    "local": "Lab08/2026-09-17/Lab08_KKR.md",
+    "as_of": "2026-09-10",
+    "status": "archived provider snapshots; KKR quote discrepancy remains; not current prices"
+  },
+  "FACULTY": {
+    "local": "Assignment_Reference/FACULTY_RESPONSE_USER_SUPPLIED.txt",
+    "provenance": "Exact text supplied by Bernat; not independently retrieved email",
+    "disposition": "Faculty declines specific advice and leaves case to student defense; no unconditional approval, prohibition or grading assurance inferred"
+  },
+  "BX_Q226": {
+    "title": "Blackstone second-quarter2026 earnings release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526313250/d153439dex991.htm",
+    "as_of": "2026-06-30",
+    "published": "2026-07-23",
+    "locators": "printedpp.17,24,28,31; LTM reconpp.28\u201329",
+    "status": "Primary SEC exhibit inspected October19; selected figures transcribed in closeout_analysis.py; no downloaded full original claimed"
+  },
+  "CWA_Q226": {
+    "title": "Commonwealth statutory second-quarter2026 statement",
+    "url": "https://www.globalatlantic.com/content/dam/global-atlantic/investors/financial-statements/annual-and-quarterly-statements/cwa-q2-2026-quarterly-statements-verifications.pdf",
+    "as_of": "2026-06-30",
+    "locators": "balance printedp.3; capital/surplus p.4; Note13 PDF index21",
+    "status": "Issuer-hosted statutory filing inspected October19; selected reported amounts and rule scope preserved; no group-wide future remittance inferred"
+  }
+}

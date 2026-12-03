@@ -1,0 +1,18 @@
+{
+  "source": "U.S. Department of the Treasury, Daily Treasury Par Yield Curve Rates",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "observation_date": "2026-09-10",
+  "retrieved_date": "2026-10-19",
+  "verification": "Direct issuer table inspected through web tool; maturity header matched to dated row. Selected observations transcribed; not a downloaded full CSV.",
+  "units": "percent",
+  "observations": {
+    "1 Yr": 4.28,
+    "2 Yr": 4.56,
+    "3 Yr": 4.63,
+    "5 Yr": 4.75,
+    "7 Yr": 4.84,
+    "10 Yr": 4.95,
+    "20 Yr": 5.39,
+    "30 Yr": 5.37
+  }
+}
