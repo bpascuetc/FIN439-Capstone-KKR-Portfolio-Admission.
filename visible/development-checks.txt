@@ -1,0 +1,13 @@
+Development verification, December 3, 2026 | Python 3.12.3 | Darwin x86_64 | NumPy 2.4.4 | Streamlit 1.66.1
+PASS frozen baseline JSON, KKR downside, ETF candidate, benchmark and admission
+PASS synthetic exact-boundary arithmetic and five contract rejections
+PASS historical FPAUM/FRE reconciliation, all statement links, WACC/g and bridge directions, corruptions refused, signed negative FCFF, invalid perpetuity.
+PASS inherited issuer operating-model assertions
+PASS professor-template evidence graph structure
+PASS Codex manual challenge JSON and unsupported evidence rejection
+Initial AppTest exceeded its default 3-second budget. Rerunning with a 30-second budget.
+PASS Streamlit baseline and full manual AI review workflow (1.73s)
+PASS archived local source SHA-256 and reproduced ETF moments, dates and ticker order (separate local check)
+No official locked case, third-party cold run, or Purdue API completion was executed.
+PASS normal Streamlit startup and health endpoint on localhost. The first launch was blocked by sandbox socket permissions. The same entry point ran with approved local access.
+PASS local document links and all 14 working manifest rows.

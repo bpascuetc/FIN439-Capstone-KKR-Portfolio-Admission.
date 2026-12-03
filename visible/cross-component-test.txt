@@ -1,0 +1,4 @@
+PASS: baseline equals visible/baseline.json
+PASS: valid shared price/value packet yields 1.4602% direct loss
+PASS: date join rejected (2026-09-10 → 2026-09-30)
+Result: admission unavailable; no loss or approval emitted from the invalid packet.
