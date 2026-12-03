@@ -1,0 +1,1279 @@
+{
+  "status": "CONDITIONAL / FACULTY RESPONSE RECEIVED; NO ELIGIBILITY WAIVER",
+  "historical_inputs": {
+    "private_equity": {
+      "fpaum_start": 119598.0,
+      "fpaum_end": 151239.0,
+      "fees": 1529.169,
+      "catchup": 17.0,
+      "advisory": 11.4,
+      "new_capital": 34442.0,
+      "acquisitions": 3214.0,
+      "distributions": 7649.0,
+      "redemptions": 105.0,
+      "fee_base_reduction": 1281.0,
+      "market_change": 3020.0
+    },
+    "real_assets": {
+      "fpaum_start": 139681.0,
+      "fpaum_end": 163451.0,
+      "fees": 1300.924,
+      "catchup": 71.1,
+      "advisory": 5.6,
+      "new_capital": 34839.0,
+      "acquisitions": 0.0,
+      "distributions": 11668.0,
+      "redemptions": 302.0,
+      "fee_base_reduction": 1908.0,
+      "market_change": 2809.0
+    },
+    "credit": {
+      "fpaum_start": 252684.0,
+      "fpaum_end": 289454.0,
+      "fees": 1270.748,
+      "catchup": 0.0,
+      "advisory": 0.0,
+      "new_capital": 60107.0,
+      "acquisitions": 0.0,
+      "distributions": 24977.0,
+      "redemptions": 5968.0,
+      "fee_base_reduction": 0.0,
+      "market_change": 7608.0
+    }
+  },
+  "wacc_inputs": {
+    "risk_free": 0.0495,
+    "levered_beta": 1.793,
+    "equity_risk_premium": 0.05,
+    "debt_spread": 0.015,
+    "tax_rate": 0.25,
+    "equity_market_value": 95335.41551457,
+    "parent_debt_par": 9298.541
+  },
+  "wacc_calculation": {
+    "cost_of_equity": 0.13915,
+    "pre_tax_cost_of_debt": 0.0645,
+    "equity_weight": 0.9111326637189219,
+    "debt_weight": 0.08886733628107814,
+    "wacc": 0.13108306754908514
+  },
+  "scenarios": {
+    "base": {
+      "assumptions": {
+        "new_capital_rate": 0.2,
+        "distribution_rate": 0.08,
+        "redemption_rate": 0.01,
+        "fee_base_reduction_rate": 0.01,
+        "market_change_rate": 0.02,
+        "fee_yield_change": 0.0,
+        "transaction_growth": 0.05,
+        "performance_fee_growth": 0.05,
+        "fee_comp_ratio": 0.1750112832968882,
+        "opex_growth": 0.05,
+        "sbc_ratio": 0.11571174441444247,
+        "tax_rate": 0.25,
+        "ar_ratio": 0.08,
+        "ap_ratio": 0.04,
+        "capex_ratio": 0.029908643433307246,
+        "depreciation_rate": 0.08344455857418467,
+        "opening_operating_cash": 1000.0,
+        "opening_ppe": 975.498,
+        "base_da_allocation": 81.4,
+        "wacc": 0.13108306754908514,
+        "terminal_growth": 0.03,
+        "terminal_roic": 0.15,
+        "valuation_stub": 0.30684931506849317,
+        "shares": 945.131511,
+        "market_reference": 100.87,
+        "principal_equity": 7961.965,
+        "ga_equity": 11799.44,
+        "holdings_equity": 3554.516436,
+        "excess_cash": 4314.264,
+        "parent_debt": 9298.541,
+        "preferred_dividend_claim": 220.355626,
+        "settlement_claim": 250.0,
+        "carry_equity": 0.0
+      },
+      "statements": [
+        {
+          "year": 2026,
+          "fpaum": {
+            "private_equity": 169387.68,
+            "real_assets": 183065.12,
+            "credit": 324188.48
+          },
+          "fpaum_details": {
+            "private_equity": {
+              "start": 151239.0,
+              "new_capital": 30247.800000000003,
+              "distributions": 12099.12,
+              "redemptions": 1512.39,
+              "fee_base_reduction": 1512.39,
+              "market_change": 3024.78,
+              "end": 169387.68,
+              "fee_yield": 0.011082451806806308,
+              "management_fees": 1776.6648645381538
+            },
+            "real_assets": {
+              "start": 163451.0,
+              "new_capital": 32690.2,
+              "distributions": 13076.08,
+              "redemptions": 1634.51,
+              "fee_base_reduction": 1634.51,
+              "market_change": 3269.02,
+              "end": 183065.12,
+              "fee_yield": 0.008077167702519036,
+              "management_fees": 1399.4344064331053
+            },
+            "credit": {
+              "start": 289454.0,
+              "new_capital": 57890.8,
+              "distributions": 23156.32,
+              "redemptions": 2894.54,
+              "fee_base_reduction": 2894.54,
+              "market_change": 5789.08,
+              "end": 324188.48,
+              "fee_yield": 0.004687913409500902,
+              "management_fees": 1438.3514053156946
+            }
+          },
+          "management_fees": 4614.450676286953,
+          "transaction": 1147.20585,
+          "performance": 190.8732,
+          "revenue": 5952.5297262869535,
+          "cash_compensation": 1041.7598662603543,
+          "equity_compensation_cash_equivalent": 688.7775983074872,
+          "other_cash_opex": 670.7064,
+          "depreciation": 81.4,
+          "ebit": 3469.885861719112,
+          "tax": 867.471465429778,
+          "net_income": 2602.414396289334,
+          "ar": 476.2023781029563,
+          "ap": 238.10118905147814,
+          "change_nwc": 27.297109051478145,
+          "capex": 178.03208910967848,
+          "cfo": 2656.517287237856,
+          "cfi": -178.03208910967848,
+          "cff": 0.0,
+          "fcff": 2478.4851981281777,
+          "cash": 3478.4851981281777,
+          "ppe": 1072.1300891096785,
+          "equity": 4788.716476289334
+        },
+        {
+          "year": 2027,
+          "fpaum": {
+            "private_equity": 189714.20159999997,
+            "real_assets": 205032.93439999997,
+            "credit": 363091.0975999999
+          },
+          "fpaum_details": {
+            "private_equity": {
+              "start": 169387.68,
+              "new_capital": 33877.536,
+              "distributions": 13551.0144,
+              "redemptions": 1693.8768,
+              "fee_base_reduction": 1693.8768,
+              "market_change": 3387.7536,
+              "end": 189714.20159999997,
+              "fee_yield": 0.011082451806806308,
+              "management_fees": 1989.864648282732
+            },
+            "real_assets": {
+              "start": 183065.12,
+              "new_capital": 36613.024,
+              "distributions": 14645.2096,
+              "redemptions": 1830.6512,
+              "fee_base_reduction": 1830.6512,
+              "market_change": 3661.3024,
+              "end": 205032.93439999997,
+              "fee_yield": 0.008077167702519036,
+              "management_fees": 1567.3665352050778
+            },
+            "credit": {
+              "start": 324188.48,
+              "new_capital": 64837.695999999996,
+              "distributions": 25935.0784,
+              "redemptions": 3241.8848,
+              "fee_base_reduction": 3241.8848,
+              "market_change": 6483.7696,
+              "end": 363091.0975999999,
+              "fee_yield": 0.004687913409500902,
+              "management_fees": 1610.953573953578
+            }
+          },
+          "management_fees": 5168.184757441388,
+          "transaction": 1204.5661425,
+          "performance": 200.41686,
+          "revenue": 6573.167759941388,
+          "cash_compensation": 1150.3785249930743,
+          "equity_compensation_cash_equivalent": 760.5927078315913,
+          "other_cash_opex": 704.2417200000001,
+          "depreciation": 89.4634220198584,
+          "ebit": 3868.491385096864,
+          "tax": 967.122846274216,
+          "net_income": 2901.368538822648,
+          "ar": 525.8534207953111,
+          "ap": 262.92671039765554,
+          "change_nwc": 24.825521346177396,
+          "capex": 196.59453075939788,
+          "cfo": 2966.0064394963288,
+          "cfi": -196.59453075939788,
+          "cff": 0.0,
+          "fcff": 2769.411908736931,
+          "cash": 6247.897106865108,
+          "ppe": 1179.261197849218,
+          "equity": 7690.085015111983
+        },
+        {
+          "year": 2028,
+          "fpaum": {
+            "private_equity": 212479.90579199995,
+            "real_assets": 229636.88652799994,
+            "credit": 406662.02931199985
+          },
+          "fpaum_details": {
+            "private_equity": {
+              "start": 189714.20159999997,
+              "new_capital": 37942.840319999996,
+              "distributions": 15177.136127999998,
+              "redemptions": 1897.1420159999998,
+              "fee_base_reduction": 1897.1420159999998,
+              "market_change": 3794.2840319999996,
+              "end": 212479.90579199995,
+              "fee_yield": 0.011082451806806308,
+              "management_fees": 2228.6484060766597
+            },
+            "real_assets": {
+              "start": 205032.93439999997,
+              "new_capital": 41006.586879999995,
+              "distributions": 16402.634751999998,
+              "redemptions": 2050.3293439999998,
+              "fee_base_reduction": 2050.3293439999998,
+              "market_change": 4100.6586879999995,
+              "end": 229636.88652799994,
+              "fee_yield": 0.008077167702519036,
+              "management_fees": 1755.450519429687
+            },
+            "credit": {
+              "start": 363091.0975999999,
+              "new_capital": 72618.21951999998,
+              "distributions": 29047.287807999994,
+              "redemptions": 3630.910975999999,
+              "fee_base_reduction": 3630.910975999999,
+              "market_change": 7261.821951999998,
+              "end": 406662.02931199985,
+              "fee_yield": 0.004687913409500902,
+              "management_fees": 1804.2680028280067
+            }
+          },
+          "management_fees": 5788.366928334353,
+          "transaction": 1264.7944496250002,
+          "performance": 210.43770300000003,
+          "revenue": 7263.599080959353,
+          "cash_compensation": 1271.211796512794,
+          "equity_compensation_cash_equivalent": 840.4837203849479,
+          "other_cash_opex": 739.4538060000001,
+          "depreciation": 98.40293009819226,
+          "ebit": 4314.046827963419,
+          "tax": 1078.5117069908547,
+          "net_income": 3235.535120972564,
+          "ar": 581.0879264767483,
+          "ap": 290.54396323837415,
+          "change_nwc": 27.617252840718606,
+          "capex": 217.2443949549115,
+          "cfo": 3306.320798230038,
+          "cfi": -217.2443949549115,
+          "cff": 0.0,
+          "fcff": 3089.0764032751263,
+          "cash": 9336.973510140235,
+          "ppe": 1298.1026627059373,
+          "equity": 10925.620136084548
+        },
+        {
+          "year": 2029,
+          "fpaum": {
+            "private_equity": 237977.49448703992,
+            "real_assets": 257193.3129113599,
+            "credit": 455461.4728294398
+          },
+          "fpaum_details": {
+            "private_equity": {
+              "start": 212479.90579199995,
+              "new_capital": 42495.98115839999,
+              "distributions": 16998.392463359996,
+              "redemptions": 2124.7990579199995,
+              "fee_base_reduction": 2124.7990579199995,
+              "market_change": 4249.598115839999,
+              "end": 237977.49448703992,
+              "fee_yield": 0.011082451806806308,
+              "management_fees": 2496.0862148058586
+            },
+            "real_assets": {
+              "start": 229636.88652799994,
+              "new_capital": 45927.37730559999,
+              "distributions": 18370.950922239997,
+              "redemptions": 2296.3688652799997,
+              "fee_base_reduction": 2296.3688652799997,
+              "market_change": 4592.737730559999,
+              "end": 257193.3129113599,
+              "fee_yield": 0.008077167702519036,
+              "management_fees": 1966.104581761249
+            },
+            "credit": {
+              "start": 406662.02931199985,
+              "new_capital": 81332.40586239997,
+              "distributions": 32532.96234495999,
+              "redemptions": 4066.6202931199987,
+              "fee_base_reduction": 4066.6202931199987,
+              "market_change": 8133.240586239997,
+              "end": 455461.4728294398,
+              "fee_yield": 0.004687913409500902,
+              "management_fees": 2020.7801631673672
+            }
+          },
+          "management_fees": 6482.9709597344745,
+          "transaction": 1328.0341721062503,
+          "performance": 220.95958815000003,
+          "revenue": 8031.964719990725,
+          "cash_compensation": 1405.684453040908,
+          "equity_compensation_cash_equivalent": 929.3926488253858,
+          "other_cash_opex": 776.4264963000002,
+          "depreciation": 108.31960367347068,
+          "ebit": 4812.14151815096,
+          "tax": 1203.03537953774,
+          "net_income": 3609.10613861322,
+          "ar": 642.557177599258,
+          "ap": 321.278588799629,
+          "change_nwc": 30.73462556125486,
+          "capex": 240.22516887910606,
+          "cfo": 3686.691116725436,
+          "cfi": -240.22516887910606,
+          "cff": 0.0,
+          "fcff": 3446.46594784633,
+          "cash": 12783.439457986566,
+          "ppe": 1430.0082279115727,
+          "equity": 14534.726274697769
+        },
+        {
+          "year": 2030,
+          "fpaum": {
+            "private_equity": 266534.7938254847,
+            "real_assets": 288056.5104607231,
+            "credit": 510116.84956897254
+          },
+          "fpaum_details": {
+            "private_equity": {
+              "start": 237977.49448703992,
+              "new_capital": 47595.49889740799,
+              "distributions": 19038.199558963195,
+              "redemptions": 2379.7749448703994,
+              "fee_base_reduction": 2379.7749448703994,
+              "market_change": 4759.549889740799,
+              "end": 266534.7938254847,
+              "fee_yield": 0.011082451806806308,
+              "management_fees": 2795.6165605825618
+            },
+            "real_assets": {
+              "start": 257193.3129113599,
+              "new_capital": 51438.66258227199,
+              "distributions": 20575.465032908793,
+              "redemptions": 2571.933129113599,
+              "fee_base_reduction": 2571.933129113599,
+              "market_change": 5143.866258227198,
+              "end": 288056.5104607231,
+              "fee_yield": 0.008077167702519036,
+              "management_fees": 2202.037131572599
+            },
+            "credit": {
+              "start": 455461.4728294398,
+              "new_capital": 91092.29456588796,
+              "distributions": 36436.91782635519,
+              "redemptions": 4554.614728294398,
+              "fee_base_reduction": 4554.614728294398,
+              "market_change": 9109.229456588797,
+              "end": 510116.84956897254,
+              "fee_yield": 0.004687913409500902,
+              "management_fees": 2263.273782747451
+            }
+          },
+          "management_fees": 7260.927474902612,
+          "transaction": 1394.4358807115627,
+          "performance": 232.00756755750004,
+          "revenue": 8887.370923171675,
+          "cash_compensation": 1555.3901903997248,
+          "equity_compensation_cash_equivalent": 1028.3731927783886,
+          "other_cash_opex": 815.2478211150002,
+          "depreciation": 119.32640533553325,
+          "ebit": 5369.033313543028,
+          "tax": 1342.258328385757,
+          "net_income": 4026.774985157271,
+          "ar": 710.989673853734,
+          "ap": 355.494836926867,
+          "change_nwc": 34.216248127237975,
+          "capex": 265.8092080006843,
+          "cfo": 4111.885142365566,
+          "cfi": -265.8092080006843,
+          "cff": 0.0,
+          "fcff": 3846.0759343648815,
+          "cash": 16629.515392351448,
+          "ppe": 1576.4910305767237,
+          "equity": 18561.50125985504
+        }
+      ],
+      "valuation": {
+        "explicit_pv": 9971.036506838172,
+        "terminal_pv": 19311.384273846987,
+        "terminal_nopat": 4147.578234711989,
+        "terminal_reinvestment": 829.5156469423979,
+        "terminal_fcff": 3318.0625877695916,
+        "enterprise_value": 29282.42078068516,
+        "net_equity_bridge": 17861.288809999995,
+        "equity_value": 47143.709590685154,
+        "shares": 945.131511,
+        "price": 49.8805817412696,
+        "terminal_share": 0.659487288243084,
+        "valuation_status": "CONDITIONAL CARVE-OUT: opening operating balances/allocations and bridge not fully reconciled; faculty left scope defense to student; no explicit waiver"
+      }
+    },
+    "downside": {
+      "assumptions": {
+        "new_capital_rate": 0.12,
+        "distribution_rate": 0.1,
+        "redemption_rate": 0.03,
+        "fee_base_reduction_rate": 0.015,
+        "market_change_rate": -0.02,
+        "fee_yield_change": -0.01,
+        "transaction_growth": -0.1,
+        "performance_fee_growth": 0.0,
+        "fee_comp_ratio": 0.2150112832968882,
+        "opex_growth": 0.05,
+        "sbc_ratio": 0.11571174441444247,
+        "tax_rate": 0.25,
+        "ar_ratio": 0.08,
+        "ap_ratio": 0.04,
+        "capex_ratio": 0.029908643433307246,
+        "depreciation_rate": 0.08344455857418467,
+        "opening_operating_cash": 1000.0,
+        "opening_ppe": 975.498,
+        "base_da_allocation": 81.4,
+        "wacc": 0.15,
+        "terminal_growth": 0.03,
+        "terminal_roic": 0.15,
+        "valuation_stub": 0.30684931506849317,
+        "shares": 945.131511,
+        "market_reference": 100.87,
+        "principal_equity": 6369.572,
+        "ga_equity": 9439.552000000001,
+        "holdings_equity": 2843.6131488,
+        "excess_cash": 4314.264,
+        "parent_debt": 9298.541,
+        "preferred_dividend_claim": 220.355626,
+        "settlement_claim": 250.0,
+        "carry_equity": 0.0
+      },
+      "statements": [
+        {
+          "year": 2026,
+          "fpaum": {
+            "private_equity": 144433.245,
+            "real_assets": 156095.705,
+            "credit": 276428.57
+          },
+          "fpaum_details": {
+            "private_equity": {
+              "start": 151239.0,
+              "new_capital": 18148.68,
+              "distributions": 15123.900000000001,
+              "redemptions": 4537.17,
+              "fee_base_reduction": 2268.585,
+              "market_change": -3024.78,
+              "end": 144433.245,
+              "fee_yield": 0.010971627288738245,
+              "management_fees": 1622.0028358822499
+            },
+            "real_assets": {
+              "start": 163451.0,
+              "new_capital": 19614.12,
+              "distributions": 16345.1,
+              "redemptions": 4903.53,
+              "fee_base_reduction": 2451.765,
+              "market_change": -3269.02,
+              "end": 156095.705,
+              "fee_yield": 0.007996396025493846,
+              "management_fees": 1277.611000910827
+            },
+            "credit": {
+              "start": 289454.0,
+              "new_capital": 34734.479999999996,
+              "distributions": 28945.4,
+              "redemptions": 8683.619999999999,
+              "fee_base_reduction": 4341.8099999999995,
+              "market_change": -5789.08,
+              "end": 276428.57,
+              "fee_yield": 0.004641034275405893,
+              "management_fees": 1313.1402016123875
+            }
+          },
+          "management_fees": 4212.754038405465,
+          "transaction": 983.3193,
+          "performance": 181.784,
+          "revenue": 5377.857338405464,
+          "cash_compensation": 1156.3000077181464,
+          "equity_compensation_cash_equivalent": 622.281253838907,
+          "other_cash_opex": 670.7064,
+          "depreciation": 81.4,
+          "ebit": 2847.1696768484103,
+          "tax": 711.7924192121026,
+          "net_income": 2135.3772576363076,
+          "ar": 430.22858707243716,
+          "ap": 215.11429353621858,
+          "change_nwc": 4.310213536218583,
+          "capex": 160.84441756956377,
+          "cfo": 2212.467044100089,
+          "cfi": -160.84441756956377,
+          "cff": 0.0,
+          "fcff": 2051.6226265305254,
+          "cash": 3051.6226265305254,
+          "ppe": 1054.9424175695638,
+          "equity": 4321.6793376363075
+        },
+        {
+          "year": 2027,
+          "fpaum": {
+            "private_equity": 137933.748975,
+            "real_assets": 149071.39827499999,
+            "credit": 263989.28435
+          },
+          "fpaum_details": {
+            "private_equity": {
+              "start": 144433.245,
+              "new_capital": 17331.9894,
+              "distributions": 14443.3245,
+              "redemptions": 4332.99735,
+              "fee_base_reduction": 2166.498675,
+              "market_change": -2888.6648999999998,
+              "end": 137933.748975,
+              "fee_yield": 0.010861911015850862,
+              "management_fees": 1533.5225811848732
+            },
+            "real_assets": {
+              "start": 156095.705,
+              "new_capital": 18731.484599999996,
+              "distributions": 15609.5705,
+              "redemptions": 4682.871149999999,
+              "fee_base_reduction": 2341.4355749999995,
+              "market_change": -3121.9141,
+              "end": 149071.39827499999,
+              "fee_yield": 0.007916432065238907,
+              "management_fees": 1207.9173208111415
+            },
+            "credit": {
+              "start": 276428.57,
+              "new_capital": 33171.4284,
+              "distributions": 27642.857000000004,
+              "redemptions": 8292.8571,
+              "fee_base_reduction": 4146.42855,
+              "market_change": -5528.5714,
+              "end": 263989.28435,
+              "fee_yield": 0.004594623932651834,
+              "management_fees": 1241.5084036144315
+            }
+          },
+          "management_fees": 3982.9483056104464,
+          "transaction": 884.98737,
+          "performance": 181.784,
+          "revenue": 5049.719675610446,
+          "cash_compensation": 1085.746707742548,
+          "equity_compensation_cash_equivalent": 584.3118724688172,
+          "other_cash_opex": 704.2417200000001,
+          "depreciation": 88.02920435527545,
+          "ebit": 2587.390171043805,
+          "tax": 646.8475427609512,
+          "net_income": 1940.5426282828537,
+          "ar": 403.97757404883566,
+          "ap": 201.98878702441783,
+          "change_nwc": -13.12550651180075,
+          "capex": 151.03026521598875,
+          "cfo": 2041.6973391499298,
+          "cfi": -151.03026521598875,
+          "cff": 0.0,
+          "fcff": 1890.667073933941,
+          "cash": 4942.2897004644665,
+          "ppe": 1117.943478430277,
+          "equity": 6262.221965919161
+        },
+        {
+          "year": 2028,
+          "fpaum": {
+            "private_equity": 131726.73027112498,
+            "real_assets": 142363.18535262498,
+            "credit": 252109.76655424997
+          },
+          "fpaum_details": {
+            "private_equity": {
+              "start": 137933.748975,
+              "new_capital": 16552.049876999998,
+              "distributions": 13793.3748975,
+              "redemptions": 4138.012469249999,
+              "fee_base_reduction": 2069.0062346249997,
+              "market_change": -2758.6749795,
+              "end": 131726.73027112498,
+              "fee_yield": 0.010753291905692354,
+              "management_fees": 1449.8689243812385
+            },
+            "real_assets": {
+              "start": 149071.39827499999,
+              "new_capital": 17888.567793,
+              "distributions": 14907.1398275,
+              "redemptions": 4472.14194825,
+              "fee_base_reduction": 2236.070974125,
+              "market_change": -2981.4279654999996,
+              "end": 142363.18535262498,
+              "fee_yield": 0.007837267744586518,
+              "management_fees": 1142.0254309608936
+            },
+            "credit": {
+              "start": 263989.28435,
+              "new_capital": 31678.714121999994,
+              "distributions": 26398.928434999998,
+              "redemptions": 7919.6785304999985,
+              "fee_base_reduction": 3959.8392652499992,
+              "market_change": -5279.785687,
+              "end": 252109.76655424997,
+              "fee_yield": 0.004548677693325316,
+              "management_fees": 1173.7841201972642
+            }
+          },
+          "management_fees": 3765.6784755393965,
+          "transaction": 796.488633,
+          "performance": 181.784,
+          "revenue": 4743.951108539396,
+          "cash_compensation": 1020.0030157447509,
+          "equity_compensation_cash_equivalent": 548.9308581859216,
+          "other_cash_opex": 739.4538060000001,
+          "depreciation": 93.28630006850301,
+          "ebit": 2342.277128540221,
+          "tax": 585.5692821350552,
+          "net_income": 1756.7078464051656,
+          "ar": 379.5160886831517,
+          "ap": 189.75804434157584,
+          "change_nwc": -12.230742682841992,
+          "capex": 141.88514217034745,
+          "cfo": 1862.2248891565105,
+          "cfi": -141.88514217034745,
+          "cff": 0.0,
+          "fcff": 1720.339746986163,
+          "cash": 6662.629447450629,
+          "ppe": 1166.5423205321217,
+          "equity": 8018.929812324327
+        },
+        {
+          "year": 2029,
+          "fpaum": {
+            "private_equity": 125799.02740892435,
+            "real_assets": 135956.84201175685,
+            "credit": 240764.8270593087
+          },
+          "fpaum_details": {
+            "private_equity": {
+              "start": 131726.73027112498,
+              "new_capital": 15807.207632534997,
+              "distributions": 13172.673027112498,
+              "redemptions": 3951.8019081337493,
+              "fee_base_reduction": 1975.9009540668746,
+              "market_change": -2634.5346054224997,
+              "end": 125799.02740892435,
+              "fee_yield": 0.01064575898663543,
+              "management_fees": 1370.7785745562417
+            },
+            "real_assets": {
+              "start": 142363.18535262498,
+              "new_capital": 17083.582242314995,
+              "distributions": 14236.318535262499,
+              "redemptions": 4270.895560578749,
+              "fee_base_reduction": 2135.4477802893744,
+              "market_change": -2847.2637070524997,
+              "end": 135956.84201175685,
+              "fee_yield": 0.0077588950671406524,
+              "management_fees": 1079.7279437019768
+            },
+            "credit": {
+              "start": 252109.76655424997,
+              "new_capital": 30253.171986509995,
+              "distributions": 25210.976655424998,
+              "redemptions": 7563.292996627499,
+              "fee_base_reduction": 3781.6464983137494,
+              "market_change": -5042.195331084999,
+              "end": 240764.8270593087,
+              "fee_yield": 0.004503190916392063,
+              "management_fees": 1109.7541964405034
+            }
+          },
+          "management_fees": 3560.260714698722,
+          "transaction": 716.8397697,
+          "performance": 181.784,
+          "revenue": 4458.884484398722,
+          "cash_compensation": 958.7104750631529,
+          "equity_compensation_cash_equivalent": 515.945301832268,
+          "other_cash_opex": 776.4264963000002,
+          "depreciation": 97.34160899490794,
+          "ebit": 2110.460602208393,
+          "tax": 527.6151505520983,
+          "net_income": 1582.8454516562947,
+          "ar": 356.71075875189774,
+          "ap": 178.35537937594887,
+          "change_nwc": -11.402664965626968,
+          "capex": 133.3591861541874,
+          "cfo": 1691.5897256168296,
+          "cfi": -133.3591861541874,
+          "cff": 0.0,
+          "fcff": 1558.2305394626421,
+          "cash": 8220.859986913272,
+          "ppe": 1202.5598976914011,
+          "equity": 9601.775263980622
+        },
+        {
+          "year": 2030,
+          "fpaum": {
+            "private_equity": 120138.07117552275,
+            "real_assets": 129838.78412122779,
+            "credit": 229930.4098416398
+          },
+          "fpaum_details": {
+            "private_equity": {
+              "start": 125799.02740892435,
+              "new_capital": 15095.883289070922,
+              "distributions": 12579.902740892436,
+              "redemptions": 3773.9708222677305,
+              "fee_base_reduction": 1886.9854111338652,
+              "market_change": -2515.980548178487,
+              "end": 120138.07117552275,
+              "fee_yield": 0.010539301396769075,
+              "management_fees": 1296.0026033141985
+            },
+            "real_assets": {
+              "start": 135956.84201175685,
+              "new_capital": 16314.821041410822,
+              "distributions": 13595.684201175685,
+              "redemptions": 4078.7052603527054,
+              "fee_base_reduction": 2039.3526301763527,
+              "market_change": -2719.136840235137,
+              "end": 129838.78412122779,
+              "fee_yield": 0.007681306116469245,
+              "management_fees": 1020.8287843730338
+            },
+            "credit": {
+              "start": 240764.8270593087,
+              "new_capital": 28891.779247117043,
+              "distributions": 24076.482705930874,
+              "redemptions": 7222.944811779261,
+              "fee_base_reduction": 3611.4724058896304,
+              "market_change": -4815.296541186174,
+              "end": 229930.4098416398,
+              "fee_yield": 0.004458159007228141,
+              "management_fees": 1049.2171050246736
+            }
+          },
+          "management_fees": 3366.048492711906,
+          "transaction": 645.15579273,
+          "performance": 181.784,
+          "revenue": 4192.988285441906,
+          "cash_compensation": 901.5397921016831,
+          "equity_compensation_cash_equivalent": 485.17798881780516,
+          "other_cash_opex": 815.2478211150002,
+          "depreciation": 100.34707982187565,
+          "ebit": 1890.6756035855417,
+          "tax": 472.6689008963854,
+          "net_income": 1418.0067026891563,
+          "ar": 335.43906283535244,
+          "ap": 167.71953141767622,
+          "change_nwc": -10.635847958272649,
+          "capex": 125.40659154931626,
+          "cfo": 1528.9896304693048,
+          "cfi": -125.40659154931626,
+          "cff": 0.0,
+          "fcff": 1403.5830389199884,
+          "cash": 9624.443025833261,
+          "ppe": 1227.6194094188418,
+          "equity": 11019.781966669778
+        }
+      ],
+      "valuation": {
+        "explicit_pv": 5174.735937097194,
+        "terminal_pv": 5333.444709027476,
+        "terminal_nopat": 1460.5469037698308,
+        "terminal_reinvestment": 292.1093807539662,
+        "terminal_fcff": 1168.4375230158646,
+        "enterprise_value": 10508.18064612467,
+        "net_equity_bridge": 13198.104522800002,
+        "equity_value": 23706.285168924675,
+        "shares": 945.131511,
+        "price": 25.082525440128588,
+        "terminal_share": 0.5075516769874342,
+        "valuation_status": "CONDITIONAL CARVE-OUT: opening operating balances/allocations and bridge not fully reconciled; faculty left scope defense to student; no explicit waiver"
+      }
+    },
+    "upside": {
+      "assumptions": {
+        "new_capital_rate": 0.23,
+        "distribution_rate": 0.07,
+        "redemption_rate": 0.005,
+        "fee_base_reduction_rate": 0.005,
+        "market_change_rate": 0.03,
+        "fee_yield_change": 0.0,
+        "transaction_growth": 0.1,
+        "performance_fee_growth": 0.1,
+        "fee_comp_ratio": 0.1550112832968882,
+        "opex_growth": 0.05,
+        "sbc_ratio": 0.11571174441444247,
+        "tax_rate": 0.25,
+        "ar_ratio": 0.08,
+        "ap_ratio": 0.04,
+        "capex_ratio": 0.029908643433307246,
+        "depreciation_rate": 0.08344455857418467,
+        "opening_operating_cash": 1000.0,
+        "opening_ppe": 975.498,
+        "base_da_allocation": 81.4,
+        "wacc": 0.115,
+        "terminal_growth": 0.03,
+        "terminal_roic": 0.15,
+        "valuation_stub": 0.30684931506849317,
+        "shares": 945.131511,
+        "market_reference": 100.87,
+        "principal_equity": 7961.965,
+        "ga_equity": 11799.44,
+        "holdings_equity": 3554.516436,
+        "excess_cash": 4314.264,
+        "parent_debt": 9298.541,
+        "preferred_dividend_claim": 220.355626,
+        "settlement_claim": 250.0,
+        "carry_equity": 0.0
+      },
+      "statements": [
+        {
+          "year": 2026,
+          "fpaum": {
+            "private_equity": 178462.02000000002,
+            "real_assets": 192872.18000000002,
+            "credit": 341555.72000000003
+          },
+          "fpaum_details": {
+            "private_equity": {
+              "start": 151239.0,
+              "new_capital": 34784.97,
+              "distributions": 10586.730000000001,
+              "redemptions": 756.195,
+              "fee_base_reduction": 756.195,
+              "market_change": 4537.17,
+              "end": 178462.02000000002,
+              "fee_yield": 0.011082451806806308,
+              "management_fees": 1826.9478324024415
+            },
+            "real_assets": {
+              "start": 163451.0,
+              "new_capital": 37593.73,
+              "distributions": 11441.570000000002,
+              "redemptions": 817.255,
+              "fee_base_reduction": 817.255,
+              "market_change": 4903.53,
+              "end": 192872.18000000002,
+              "fee_yield": 0.008077167702519036,
+              "management_fees": 1439.0410405774387
+            },
+            "credit": {
+              "start": 289454.0,
+              "new_capital": 66574.42,
+              "distributions": 20261.780000000002,
+              "redemptions": 1447.27,
+              "fee_base_reduction": 1447.27,
+              "market_change": 8683.619999999999,
+              "end": 341555.72000000003,
+              "fee_yield": 0.004687913409500902,
+              "management_fees": 1479.0594639567048
+            }
+          },
+          "management_fees": 4745.048336936585,
+          "transaction": 1201.8347,
+          "performance": 199.9624,
+          "revenue": 6146.845436936585,
+          "cash_compensation": 952.8303994071616,
+          "equity_compensation_cash_equivalent": 711.2622081538881,
+          "other_cash_opex": 670.7064,
+          "depreciation": 81.4,
+          "ebit": 3730.646429375535,
+          "tax": 932.6616073438837,
+          "net_income": 2797.984822031651,
+          "ar": 491.74763495492687,
+          "ap": 245.87381747746343,
+          "change_nwc": 35.069737477463434,
+          "capex": 183.843808412988,
+          "cfo": 2844.3150845541877,
+          "cfi": -183.843808412988,
+          "cff": 0.0,
+          "fcff": 2660.4712761411997,
+          "cash": 3660.4712761411997,
+          "ppe": 1077.941808412988,
+          "equity": 4984.286902031652
+        },
+        {
+          "year": 2027,
+          "fpaum": {
+            "private_equity": 210585.18360000005,
+            "real_assets": 227589.17240000007,
+            "credit": 403035.7496000001
+          },
+          "fpaum_details": {
+            "private_equity": {
+              "start": 178462.02000000002,
+              "new_capital": 41046.26460000001,
+              "distributions": 12492.341400000003,
+              "redemptions": 892.3101000000001,
+              "fee_base_reduction": 892.3101000000001,
+              "market_change": 5353.8606,
+              "end": 210585.18360000005,
+              "fee_yield": 0.011082451806806308,
+              "management_fees": 2155.798442234881
+            },
+            "real_assets": {
+              "start": 192872.18000000002,
+              "new_capital": 44360.60140000001,
+              "distributions": 13501.052600000003,
+              "redemptions": 964.3609000000001,
+              "fee_base_reduction": 964.3609000000001,
+              "market_change": 5786.165400000001,
+              "end": 227589.17240000007,
+              "fee_yield": 0.008077167702519036,
+              "management_fees": 1698.0684278813776
+            },
+            "credit": {
+              "start": 341555.72000000003,
+              "new_capital": 78557.81560000002,
+              "distributions": 23908.900400000006,
+              "redemptions": 1707.7786,
+              "fee_base_reduction": 1707.7786,
+              "market_change": 10246.6716,
+              "end": 403035.7496000001,
+              "fee_yield": 0.004687913409500902,
+              "management_fees": 1745.2901674689122
+            }
+          },
+          "management_fees": 5599.157037585171,
+          "transaction": 1322.0181700000003,
+          "performance": 219.95864000000003,
+          "revenue": 7141.133847585171,
+          "cash_compensation": 1106.956321909022,
+          "equity_compensation_cash_equivalent": 826.3130546010995,
+          "other_cash_opex": 704.2417200000001,
+          "depreciation": 89.94837837168012,
+          "ebit": 4413.674372703368,
+          "tax": 1103.418593175842,
+          "net_income": 3310.255779527526,
+          "ar": 571.2907078068137,
+          "ap": 285.64535390340683,
+          "change_nwc": 39.771536425943395,
+          "capex": 213.58162595694634,
+          "cfo": 3360.4326214732628,
+          "cfi": -213.58162595694634,
+          "cff": 0.0,
+          "fcff": 3146.8509955163163,
+          "cash": 6807.3222716575165,
+          "ppe": 1201.5750559982541,
+          "equity": 8294.542681559178
+        },
+        {
+          "year": 2028,
+          "fpaum": {
+            "private_equity": 248490.51664800008,
+            "real_assets": 268555.22343200014,
+            "credit": 475582.1845280002
+          },
+          "fpaum_details": {
+            "private_equity": {
+              "start": 210585.18360000005,
+              "new_capital": 48434.592228000016,
+              "distributions": 14740.962852000004,
+              "redemptions": 1052.9259180000004,
+              "fee_base_reduction": 1052.9259180000004,
+              "market_change": 6317.555508000001,
+              "end": 248490.51664800008,
+              "fee_yield": 0.011082451806806308,
+              "management_fees": 2543.84216183716
+            },
+            "real_assets": {
+              "start": 227589.17240000007,
+              "new_capital": 52345.509652000015,
+              "distributions": 15931.242068000007,
+              "redemptions": 1137.9458620000003,
+              "fee_base_reduction": 1137.9458620000003,
+              "market_change": 6827.675172000002,
+              "end": 268555.22343200014,
+              "fee_yield": 0.008077167702519036,
+              "management_fees": 2003.720744900026
+            },
+            "credit": {
+              "start": 403035.7496000001,
+              "new_capital": 92698.22240800003,
+              "distributions": 28212.50247200001,
+              "redemptions": 2015.1787480000005,
+              "fee_base_reduction": 2015.1787480000005,
+              "market_change": 12091.072488000002,
+              "end": 475582.1845280002,
+              "fee_yield": 0.004687913409500902,
+              "management_fees": 2059.442397613316
+            }
+          },
+          "management_fees": 6607.005304350501,
+          "transaction": 1454.2199870000004,
+          "performance": 241.95450400000004,
+          "revenue": 8303.179795350501,
+          "cash_compensation": 1287.0865555220748,
+          "equity_compensation_cash_equivalent": 960.7754183067599,
+          "other_cash_opex": 739.4538060000001,
+          "depreciation": 100.26490014152554,
+          "ebit": 5215.59911538014,
+          "tax": 1303.899778845035,
+          "net_income": 3911.6993365351045,
+          "ar": 664.25438362804,
+          "ap": 332.12719181402,
+          "change_nwc": 46.481837910613194,
+          "capex": 248.33684386177916,
+          "cfo": 3965.482398766017,
+          "cfi": -248.33684386177916,
+          "cff": 0.0,
+          "fcff": 3717.145554904238,
+          "cash": 10524.467826561755,
+          "ppe": 1349.646999718508,
+          "equity": 12206.242018094283
+        },
+        {
+          "year": 2029,
+          "fpaum": {
+            "private_equity": 293218.80964464013,
+            "real_assets": 316895.1636497602,
+            "credit": 561186.9777430403
+          },
+          "fpaum_details": {
+            "private_equity": {
+              "start": 248490.51664800008,
+              "new_capital": 57152.81882904002,
+              "distributions": 17394.336165360008,
+              "redemptions": 1242.4525832400004,
+              "fee_base_reduction": 1242.4525832400004,
+              "market_change": 7454.715499440002,
+              "end": 293218.80964464013,
+              "fee_yield": 0.011082451806806308,
+              "management_fees": 3001.733750967849
+            },
+            "real_assets": {
+              "start": 268555.22343200014,
+              "new_capital": 61767.70138936004,
+              "distributions": 18798.865640240012,
+              "redemptions": 1342.7761171600007,
+              "fee_base_reduction": 1342.7761171600007,
+              "market_change": 8056.656702960004,
+              "end": 316895.1636497602,
+              "fee_yield": 0.008077167702519036,
+              "management_fees": 2364.3904789820313
+            },
+            "credit": {
+              "start": 475582.1845280002,
+              "new_capital": 109383.90244144005,
+              "distributions": 33290.75291696002,
+              "redemptions": 2377.910922640001,
+              "fee_base_reduction": 2377.910922640001,
+              "market_change": 14267.465535840005,
+              "end": 561186.9777430403,
+              "fee_yield": 0.004687913409500902,
+              "management_fees": 2430.142029183714
+            }
+          },
+          "management_fees": 7796.266259133595,
+          "transaction": 1599.6419857000005,
+          "performance": 266.14995440000007,
+          "revenue": 9662.058199233596,
+          "cash_compensation": 1497.7280407524204,
+          "equity_compensation_cash_equivalent": 1118.0136088671861,
+          "other_cash_opex": 776.4264963000002,
+          "depreciation": 112.62069812248365,
+          "ebit": 6157.269355191505,
+          "tax": 1539.3173387978763,
+          "net_income": 4617.952016393629,
+          "ar": 772.9646559386877,
+          "ap": 386.4823279693438,
+          "change_nwc": 54.355136155323805,
+          "capex": 288.97905351274034,
+          "cfo": 4676.217578360789,
+          "cfi": -288.97905351274034,
+          "cff": 0.0,
+          "fcff": 4387.238524848049,
+          "cash": 14911.706351409804,
+          "ppe": 1526.0053551087647,
+          "equity": 16824.19403448791
+        },
+        {
+          "year": 2030,
+          "fpaum": {
+            "private_equity": 345998.19538067543,
+            "real_assets": 373936.29310671706,
+            "credit": 662200.6337367876
+          },
+          "fpaum_details": {
+            "private_equity": {
+              "start": 293218.80964464013,
+              "new_capital": 67440.32621826723,
+              "distributions": 20525.31667512481,
+              "redemptions": 1466.0940482232006,
+              "fee_base_reduction": 1466.0940482232006,
+              "market_change": 8796.564289339203,
+              "end": 345998.19538067543,
+              "fee_yield": 0.011082451806806308,
+              "management_fees": 3542.0458261420627
+            },
+            "real_assets": {
+              "start": 316895.1636497602,
+              "new_capital": 72885.88763944485,
+              "distributions": 22182.661455483216,
+              "redemptions": 1584.475818248801,
+              "fee_base_reduction": 1584.475818248801,
+              "market_change": 9506.854909492806,
+              "end": 373936.29310671706,
+              "fee_yield": 0.008077167702519036,
+              "management_fees": 2789.980765198797
+            },
+            "credit": {
+              "start": 561186.9777430403,
+              "new_capital": 129073.00488089927,
+              "distributions": 39283.08844201283,
+              "redemptions": 2805.9348887152014,
+              "fee_base_reduction": 2805.9348887152014,
+              "market_change": 16835.60933229121,
+              "end": 662200.6337367876,
+              "fee_yield": 0.004687913409500902,
+              "management_fees": 2867.5675944367827
+            }
+          },
+          "management_fees": 9199.594185777643,
+          "transaction": 1759.6061842700008,
+          "performance": 292.7649498400001,
+          "revenue": 11251.965319887644,
+          "cash_compensation": 1744.1815838478649,
+          "equity_compensation_cash_equivalent": 1301.9845352550094,
+          "other_cash_opex": 815.2478211150002,
+          "depreciation": 127.3368432388928,
+          "ebit": 7263.214536430877,
+          "tax": 1815.8036341077193,
+          "net_income": 5447.410902323158,
+          "ar": 900.1572255910115,
+          "ap": 450.07861279550576,
+          "change_nwc": 63.596284826161934,
+          "capex": 336.5310186764585,
+          "cfo": 5511.151460735889,
+          "cfi": -336.5310186764585,
+          "cff": 0.0,
+          "fcff": 5174.62044205943,
+          "cash": 20086.326793469234,
+          "ppe": 1735.1995305463304,
+          "equity": 22271.60493681107
+        }
+      ],
+      "valuation": {
+        "explicit_pv": 12709.77228615503,
+        "terminal_pv": 33044.00593086285,
+        "terminal_nopat": 5610.833229392852,
+        "terminal_reinvestment": 1122.1666458785705,
+        "terminal_fcff": 4488.666583514282,
+        "enterprise_value": 45753.778217017876,
+        "net_equity_bridge": 17861.288809999995,
+        "equity_value": 63615.06702701787,
+        "shares": 945.131511,
+        "price": 67.30816429949489,
+        "terminal_share": 0.7222137103985066,
+        "valuation_status": "CONDITIONAL CARVE-OUT: opening operating balances/allocations and bridge not fully reconciled; faculty left scope defense to student; no explicit waiver"
+      }
+    }
+  },
+  "wacc_growth_grid": [
+    {
+      "wacc": 0.11,
+      "g": 0.02,
+      "price": 56.6794755765
+    },
+    {
+      "wacc": 0.11,
+      "g": 0.03,
+      "price": 57.97812469516502
+    },
+    {
+      "wacc": 0.11,
+      "g": 0.04,
+      "price": 59.596043032372286
+    },
+    {
+      "wacc": 0.12,
+      "g": 0.02,
+      "price": 52.84089903592933
+    },
+    {
+      "wacc": 0.12,
+      "g": 0.03,
+      "price": 53.66611257079382
+    },
+    {
+      "wacc": 0.12,
+      "g": 0.04,
+      "price": 54.65404426746256
+    },
+    {
+      "wacc": 0.13108306754908514,
+      "g": 0.02,
+      "price": 49.39506016714253
+    },
+    {
+      "wacc": 0.13108306754908514,
+      "g": 0.03,
+      "price": 49.8805817412696
+    },
+    {
+      "wacc": 0.13108306754908514,
+      "g": 0.04,
+      "price": 50.43602186151904
+    },
+    {
+      "wacc": 0.14,
+      "g": 0.02,
+      "price": 47.085502504092396
+    },
+    {
+      "wacc": 0.14,
+      "g": 0.03,
+      "price": 47.38656344594493
+    },
+    {
+      "wacc": 0.14,
+      "g": 0.04,
+      "price": 47.71552759704233
+    },
+    {
+      "wacc": 0.15,
+      "g": 0.02,
+      "price": 44.873063225258946
+    },
+    {
+      "wacc": 0.15,
+      "g": 0.03,
+      "price": 45.02864452951737
+    },
+    {
+      "wacc": 0.15,
+      "g": 0.04,
+      "price": 45.184225833775805
+    }
+  ],
+  "reverse_fpaum": {
+    "new_capital_rate": 0.5117869741629362,
+    "net_fpaum_growth": 0.43178697416293615,
+    "reproduced_price": 100.86999999999999,
+    "target": 100.87
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "carry_reported": 491.7359999999999,
+  "carry_clawback_net_normalization": 207.0,
+  "carry_normalized": 698.7359999999999,
+  "cases": {
+    "base": {
+      "fee_value": {
+        "explicit_pv": 9971.036506838172,
+        "terminal_pv": 19311.384273846987,
+        "terminal_nopat": 4147.578234711989,
+        "terminal_reinvestment": 829.5156469423979,
+        "terminal_fcff": 3318.0625877695916,
+        "enterprise_value": 29282.42078068516,
+        "net_equity_bridge": 17861.288809999995,
+        "equity_value": 47143.709590685154,
+        "shares": 945.131511,
+        "price": 49.8805817412696,
+        "terminal_share": 0.659487288243084,
+        "valuation_status": "CONDITIONAL CARVE-OUT: opening operating balances/allocations and bridge not fully reconciled; faculty left scope defense to student; no explicit waiver"
+      },
+      "carry": {
+        "net_start": 698.7359999999999,
+        "growth": 0.1,
+        "cash_conversion": 0.8,
+        "one_off_clawback_cash_shock": 0.0,
+        "annual_after_tax_cash": [
+          461.16576,
+          507.28233600000004,
+          558.0105696,
+          613.81162656,
+          675.1927892160002
+        ],
+        "explicit_pv": 1793.7786391143154,
+        "terminal_pv": 4047.5651916056527,
+        "value": 5841.3438307199685,
+        "scope": "normalized net realized performance-income scenario, not vintage cash reconciliation; no separate accrued-carry addition"
+      },
+      "owner_cash_reserve_pv": 0.0,
+      "total_equity": 52985.05342140512,
+      "price": 56.06103786058734
+    },
+    "downside": {
+      "fee_value": {
+        "explicit_pv": 5174.735937097194,
+        "terminal_pv": 5333.444709027476,
+        "terminal_nopat": 1460.5469037698308,
+        "terminal_reinvestment": 292.1093807539662,
+        "terminal_fcff": 1168.4375230158646,
+        "enterprise_value": 10508.18064612467,
+        "net_equity_bridge": 13198.104522800002,
+        "equity_value": 23706.285168924675,
+        "shares": 945.131511,
+        "price": 25.082525440128588,
+        "terminal_share": 0.5075516769874342,
+        "valuation_status": "CONDITIONAL CARVE-OUT: opening operating balances/allocations and bridge not fully reconciled; faculty left scope defense to student; no explicit waiver"
+      },
+      "carry": {
+        "net_start": 698.7359999999999,
+        "growth": 0.0,
+        "cash_conversion": 0.5,
+        "one_off_clawback_cash_shock": 0.0,
+        "annual_after_tax_cash": [
+          262.02599999999995,
+          262.02599999999995,
+          262.02599999999995,
+          262.02599999999995,
+          262.02599999999995
+        ],
+        "explicit_pv": 793.7020338892843,
+        "terminal_pv": 1231.9239929167516,
+        "value": 2025.626026806036,
+        "scope": "normalized net realized performance-income scenario, not vintage cash reconciliation; no separate accrued-carry addition"
+      },
+      "owner_cash_reserve_pv": 0.0,
+      "total_equity": 25731.91119573071,
+      "price": 27.225746783645974
+    },
+    "upside": {
+      "fee_value": {
+        "explicit_pv": 12709.77228615503,
+        "terminal_pv": 33044.00593086285,
+        "terminal_nopat": 5610.833229392852,
+        "terminal_reinvestment": 1122.1666458785705,
+        "terminal_fcff": 4488.666583514282,
+        "enterprise_value": 45753.778217017876,
+        "net_equity_bridge": 17861.288809999995,
+        "equity_value": 63615.06702701787,
+        "shares": 945.131511,
+        "price": 67.30816429949489,
+        "terminal_share": 0.7222137103985066,
+        "valuation_status": "CONDITIONAL CARVE-OUT: opening operating balances/allocations and bridge not fully reconciled; faculty left scope defense to student; no explicit waiver"
+      },
+      "carry": {
+        "net_start": 698.7359999999999,
+        "growth": 0.2,
+        "cash_conversion": 1.0,
+        "one_off_clawback_cash_shock": 0.0,
+        "annual_after_tax_cash": [
+          628.8623999999999,
+          754.6348799999998,
+          905.5618559999996,
+          1086.6742271999997,
+          1304.0090726399994
+        ],
+        "explicit_pv": 3119.810511127154,
+        "terminal_pv": 9887.65220369154,
+        "value": 13007.462714818694,
+        "scope": "normalized net realized performance-income scenario, not vintage cash reconciliation; no separate accrued-carry addition"
+      },
+      "owner_cash_reserve_pv": 0.0,
+      "total_equity": 76622.52974183657,
+      "price": 81.07075983612673
+    },
+    "bull_reversal": {
+      "fee_value": {
+        "explicit_pv": 15420.56860989124,
+        "terminal_pv": 54261.64164014163,
+        "terminal_nopat": 7157.692545384465,
+        "terminal_reinvestment": 1431.538509076893,
+        "terminal_fcff": 5726.154036307572,
+        "enterprise_value": 69682.21025003286,
+        "net_equity_bridge": 26334.463528000004,
+        "equity_value": 96016.67377803287,
+        "shares": 945.131511,
+        "price": 101.59080790401545,
+        "terminal_share": 0.778701499930049,
+        "valuation_status": "CONDITIONAL CARVE-OUT: opening operating balances/allocations and bridge not fully reconciled; faculty left scope defense to student; no explicit waiver"
+      },
+      "carry": {
+        "net_start": 698.7359999999999,
+        "growth": 0.25,
+        "cash_conversion": 1.0,
+        "one_off_clawback_cash_shock": 0.0,
+        "annual_after_tax_cash": [
+          655.0649999999998,
+          818.83125,
+          1023.5390624999998,
+          1279.4238281249998,
+          1599.2797851562495
+        ],
+        "explicit_pv": 3734.0596257497764,
+        "terminal_pv": 15609.592828844425,
+        "value": 19343.6524545942,
+        "scope": "normalized net realized performance-income scenario, not vintage cash reconciliation; no separate accrued-carry addition"
+      },
+      "owner_cash_reserve_pv": 0.0,
+      "total_equity": 115360.32623262706,
+      "price": 122.05743316141223
+    }
+  },
+  "bull_assumptions": {
+    "new_capital_rate": 0.3,
+    "distribution_rate": 0.07,
+    "redemption_rate": 0.005,
+    "fee_base_reduction_rate": 0.005,
+    "market_change_rate": 0.03,
+    "fee_yield_change": 0.0,
+    "transaction_growth": 0.1,
+    "performance_fee_growth": 0.1,
+    "fee_comp_ratio": 0.1550112832968882,
+    "opex_growth": 0.05,
+    "sbc_ratio": 0.11571174441444247,
+    "tax_rate": 0.25,
+    "ar_ratio": 0.08,
+    "ap_ratio": 0.04,
+    "capex_ratio": 0.029908643433307246,
+    "depreciation_rate": 0.08344455857418467,
+    "opening_operating_cash": 1000.0,
+    "opening_ppe": 975.498,
+    "base_da_allocation": 81.4,
+    "wacc": 0.1,
+    "terminal_growth": 0.03,
+    "terminal_roic": 0.15,
+    "valuation_stub": 0.30684931506849317,
+    "shares": 945.131511,
+    "market_reference": 100.87,
+    "principal_equity": 8758.1615,
+    "ga_equity": 17699.16,
+    "holdings_equity": 5331.774654,
+    "excess_cash": 4314.264,
+    "parent_debt": 9298.541,
+    "preferred_dividend_claim": 220.355626,
+    "settlement_claim": 250.0,
+    "carry_equity": 0.0
+  },
+  "residual": {
+    "market_equity": 95335.41551457,
+    "fee_plus_other_equity": 47143.709590685154,
+    "unmodeled_value_required": 48191.70592388485,
+    "unmodeled_value_per_share": 50.989418258730396,
+    "modeled_carry_value": 5841.3438307199685,
+    "remaining_value_after_modeled_carry": 42350.362093164884,
+    "required_starting_normalized_net_carry": 5764.646082523316,
+    "required_carry_multiple_of_normalized": 8.250106023624541,
+    "warning": "Residual includes all omitted assets/claims, timing, allocation errors and model misspecification; it is not pure market-implied carry or proof the market is wrong."
+  },
+  "sensitivities": [
+    {
+      "test": "D&A allocation 0.0",
+      "price": 55.798358786983535,
+      "delta": -0.26267907360380605
+    },
+    {
+      "test": "D&A allocation 40.7",
+      "price": 55.90458928035648,
+      "delta": -0.15644858023085817
+    },
+    {
+      "test": "D&A allocation 81.4",
+      "price": 56.06103786058734,
+      "delta": 0.0
+    },
+    {
+      "test": "AR/revenue 0.04",
+      "price": 56.15686323439483,
+      "delta": 0.0958253738074859
+    },
+    {
+      "test": "AR/revenue 0.16",
+      "price": 55.869387112972376,
+      "delta": -0.1916507476149647
+    },
+    {
+      "test": "AP/revenue 0.02",
+      "price": 56.01312517368359,
+      "delta": -0.04791268690375006
+    },
+    {
+      "test": "AP/revenue 0.08",
+      "price": 56.15686323439483,
+      "delta": 0.0958253738074859
+    },
+    {
+      "test": "Capex/revenue 0.015",
+      "price": 56.534007145080935,
+      "delta": 0.472969284493594
+    },
+    {
+      "test": "Capex/revenue 0.06",
+      "price": 55.106404566924,
+      "delta": -0.9546332936633419
+    },
+    {
+      "test": "Terminal ROIC 0.08",
+      "price": 51.59143203246885,
+      "delta": -4.469605828118489
+    },
+    {
+      "test": "Terminal ROIC 0.25",
+      "price": 58.10428623915579,
+      "delta": 2.0432483785684497
+    },
+    {
+      "test": "WACC 0.1",
+      "price": 72.53137155804563,
+      "delta": 16.470333697458294
+    },
+    {
+      "test": "WACC 0.15",
+      "price": 50.20603714149838,
+      "delta": -5.855000719088963
+    },
+    {
+      "test": "Tax 0.2",
+      "price": 58.57197479419308,
+      "delta": 2.510936933605741
+    },
+    {
+      "test": "Tax 0.3",
+      "price": 53.5501009269816,
+      "delta": -2.510936933605741
+    },
+    {
+      "test": "GA residual before listed book adjustments",
+      "price": 51.034718301128706,
+      "delta": -5.026319559458635
+    },
+    {
+      "test": "GA book multiple 0.5",
+      "price": 49.81881661271277,
+      "delta": -6.242221247874568
+    },
+    {
+      "test": "GA book multiple 1.5",
+      "price": 62.30325910846192,
+      "delta": 6.242221247874582
+    },
+    {
+      "test": "GA book multiple 2.0",
+      "price": 68.5454803563365,
+      "delta": 12.484442495749157
+    },
+    {
+      "test": "Principal tax haircut 0.0",
+      "price": 56.74877283972507,
+      "delta": 0.6877349791377299
+    },
+    {
+      "test": "Principal tax haircut 1291.795",
+      "price": 55.381984212993956,
+      "delta": -0.6790536475933848
+    },
+    {
+      "test": "No new carry cash",
+      "price": 49.8805817412696,
+      "delta": -6.180456119317739
+    },
+    {
+      "test": "Carry grows 20%, full cash",
+      "price": 61.32576514650632,
+      "delta": 5.26472728591898
+    },
+    {
+      "test": "Annual $500m owner cash reserve",
+      "price": 54.392920905429676,
+      "delta": -1.6681169551576644
+    },
+    {
+      "test": "Annual $1000m owner cash reserve",
+      "price": 52.72480395027202,
+      "delta": -3.336233910315322
+    },
+    {
+      "test": "Repeat $207m net clawback shock",
+      "price": 55.85014428430576,
+      "delta": -0.21089357628157757
+    }
+  ],
+  "intersegment_identity": {
+    "illustrative_fee_change": 100.0,
+    "manager_value_change": 750.0,
+    "insurer_value_change": -750.0,
+    "total_value_change": 0.0,
+    "warning": "Matched-rate after-tax teaching identity; actual legal taxes, expense costs, regulation and discount rates differ. It tests double counting, not GA fair value."
+  },
+  "peer_definition_bridge": {
+    "raw": {
+      "bx_manager_ev": 153340.31667202004,
+      "bx_adjusted_manager_earnings": 7462.4710000000005,
+      "bx_ev_multiple": 20.54819598924003,
+      "kkr_residual_manager_ev": 77474.12670457001,
+      "kkr_adjusted_manager_earnings": 4206.049,
+      "kkr_ev_multiple": 18.419691901965482,
+      "kkr_single_peer_implied_price": 110.34232462739996,
+      "status": "QUALIFIED DIAGNOSTIC: Sep 10 prices; BX Dec 2025 and KKR Jun 2026 balance/share snapshots; pre-SBC; other claims not fully reconciled; not a peer range"
+    },
+    "bx_equity_compensation": 1443.2459999999999,
+    "kkr_equity_compensation": 621.974,
+    "bx_after_sbc_multiple": 25.475093001510995,
+    "kkr_after_sbc_multiple": 21.61621246892713,
+    "kkr_normalized_after_sbc_denominator": 3791.075,
+    "normalized_single_peer_reference": 121.08291351922058,
+    "qualification": "BX equity-compensation figures from FY2025 release printed p.32; KKR clawback normalized net, not gross. No assertion BX normalization exhaustive, no peer range; claims and dates still differ."
+  },
+  "status": "Retrospective class scenarios, not complete verified whole-KKR valuation. Faculty left defense to student; no explicit eligibility waiver."
+}
