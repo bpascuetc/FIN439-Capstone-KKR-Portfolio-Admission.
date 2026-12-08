@@ -44,7 +44,7 @@ OpenAI Codex transcribed and clarified these prep notes from our discussion. The
 
 ## Locked Changed-Input Record
 
-Bernat's [pre-run prediction](https://github.com/bpascuetc/FIN439-Capstone-KKR-Portfolio-Admission./blob/754484ac1de48bead22aa9bcc77e531794e6d0c8/docs/locked-prediction.md) was uploaded on December 3, 2026 at 16:26:31 UTC−06:00. It predicted a 20–30% rise in downside value, a smaller trial loss and eligibility for research review when downside WACC fell from 15% to 12%. The original record discloses prior AI-assisted preparation and transcription. The commit verifies the recorded prediction preceded this run. AI-off authorship is unverified.
+Bernat's [pre-run prediction](https://github.com/bpascuetc/FIN439-Capstone-KKR-Portfolio-Admission./blob/754484ac1de48bead22aa9bcc77e531794e6d0c8/docs/locked-prediction.md) was uploaded on December 3, 2026 at 16:26:31 UTC−06:00. It predicted a 20–30% rise in downside value, a smaller trial loss and eligibility for research review when downside WACC fell from 15% to 12%. The original record discloses prior AI-assisted preparation and transcription. The commit verifies the recorded prediction preceded this run. Bernat states that he supplied the prediction and used Codex to refine how he expressed his reasoning in English. The pinned record retains its disclosure of prior WACC discussion, transcription and the addition of executed baseline figures. Whether this meets the course's AI-off evidence requirement remains for the instructor to determine.
 
 Codex executed `python3 analysis.py --downside-wacc 0.12 > visible/locked-wacc-12.json` on December 8, 2026 at 21:18:15 UTC from uploaded revision `43537819e2402fc25f4e09b11313b3366f6aa52e`, using Python 3.12.3 and NumPy 2.4.4 on macOS 14.8.9 (x86_64). The [saved result](../visible/locked-wacc-12.json) changes only downside WACC. The [baseline](../visible/baseline.json) reproduced via `python3 verify.py`, and the shared-input rejection test passed.
 
@@ -69,7 +69,7 @@ The response challenged whether a direct KKR stress could establish the incremen
 
 ## Cold run and integrity
 
-The development run locates the frozen JSON and starts the app in an isolated environment. A reviewer who receives only the README must still record their own environment, elapsed time, command, earliest failure, resolution and visible output path. The research packet remains **NO-GO/CLAIM WITHDRAWN for decision use** while the source refresh, reviewer cold run and publication checks are pending. No submission receipt or credential-free access has been evidenced.
+The development run locates the frozen JSON and starts the app in an isolated environment. Bernat reports that his partner Brandon independently ran the Capstone and said everything worked. This is a secondhand summary of the cold run. Brandon's exact command, environment, timing and observed output were not supplied. The research packet remains **NO-GO/CLAIM WITHDRAWN for decision use** while the source refresh, detailed cold-run evidence and publication checks are pending. No submission receipt or credential-free access has been evidenced.
 
 I am a student, not a financial professional. This document was prepared for FIN 43900 (AI Finance Applications, Purdue) as a class learning exercise. It is not professional investment research or financial advice. I used OpenAI Codex to help with research, analysis, calculations, and drafting. Any remaining errors are my own.
 
