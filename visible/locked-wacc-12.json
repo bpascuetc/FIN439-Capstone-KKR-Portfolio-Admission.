@@ -1,0 +1,76 @@
+{
+  "status": "RETROSPECTIVE CLASSROOM SCREEN",
+  "finance_action": "WATCH / DEFER \u2014 0% direct KKR; no ETF reallocation",
+  "system_action": "REVISE \u2014 research only",
+  "issuer": {
+    "ticker": "KKR",
+    "reference_date": "2026-09-10",
+    "unit": "USD/share",
+    "case": "downside",
+    "version": "Project1-2026-10-19-fee-plus-carry",
+    "reference_price": 100.87,
+    "value": 31.05333520805261
+  },
+  "issuer_cases_usd_per_share": {
+    "base": 56.06103786058734,
+    "downside": 27.225746783645974,
+    "upside": 81.07075983612673,
+    "bull_reversal": 122.05743316141223
+  },
+  "downside_wacc": 0.12,
+  "portfolio": {
+    "end": "2026-09-30",
+    "months": 60,
+    "assets": [
+      "VTI",
+      "BND",
+      "SGOV"
+    ],
+    "candidate": {
+      "weights": [
+        0.3,
+        0.0,
+        0.7
+      ],
+      "return": 0.06540816090764849,
+      "volatility": 0.04853574091331369,
+      "reserve_weight": 0.7,
+      "grid_mixes": 231,
+      "feasible_mixes": 72
+    },
+    "benchmark": {
+      "weights": [
+        0.6,
+        0.4,
+        0.0
+      ],
+      "return": 0.0771142387477783,
+      "volatility": 0.11375184427140564,
+      "passes_reserve": false
+    },
+    "return_floor": 0.065,
+    "reserve_floor": 0.03
+  },
+  "policy_assumptions": {
+    "trial_weight": 0.02,
+    "loss_limit": 0.01,
+    "entry_discount": 0.2
+  },
+  "admission": {
+    "issuer_downside_fraction": 0.6921449865366054,
+    "trial_portfolio_loss_fraction": 0.013842899730732107,
+    "historical_entry_ceiling": 24.84266816644209,
+    "trial_funding_weights": {
+      "VTI_reduction": 0.02,
+      "KKR_increase": 0.02
+    },
+    "checks": {
+      "downside_margin": false,
+      "direct_loss_budget": false,
+      "vti_funding": true
+    },
+    "screen": "DO NOT ADD"
+  },
+  "scope": "Issuer-only mark-to-scenario shock. ETF marks fixed; indirect KKR overlap, total portfolio drawdown, KKR covariance, expected return and costs excluded.",
+  "timing": "September 10 issuer reference reconstructed October 19 plus September 30 ETF estimates retrieved October 22. This combined screen could not have run point-in-time on September 10."
+}
