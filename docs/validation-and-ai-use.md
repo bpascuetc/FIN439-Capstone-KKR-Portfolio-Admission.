@@ -74,3 +74,4 @@ The development run locates the frozen JSON and starts the app in an isolated en
 I am a student, not a financial professional. This document was prepared for FIN 43900 (AI Finance Applications, Purdue) as a class learning exercise. It is not professional investment research or financial advice. I used OpenAI Codex to help with research, analysis, calculations, and drafting. Any remaining errors are my own.
 
 
+
