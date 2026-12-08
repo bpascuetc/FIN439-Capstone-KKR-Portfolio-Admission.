@@ -14,9 +14,9 @@ The GitHub links point to the app, written materials and executed evidence used 
 | Validation and AI record | [Validation record](https://github.com/bpascuetc/FIN439-Capstone-KKR-Portfolio-Admission./blob/main/docs/validation-and-ai-use.md) and [pre-run prediction](https://github.com/bpascuetc/FIN439-Capstone-KKR-Portfolio-Admission./blob/754484ac1de48bead22aa9bcc77e531794e6d0c8/docs/locked-prediction.md) |
 | AI component | [ai_review.py](https://github.com/bpascuetc/FIN439-Capstone-KKR-Portfolio-Admission./blob/main/ai_review.py), `request_challenge()` and `guard()`, with the [reviewed manual challenge export](https://github.com/bpascuetc/FIN439-Capstone-KKR-Portfolio-Admission./blob/main/visible/ai-challenge-record.json) |
 | Launch post draft | [Launch post](https://github.com/bpascuetc/FIN439-Capstone-KKR-Portfolio-Admission./blob/main/docs/launch-post.md) |
-| Video 1 ‚Äî how I built it with AI | YouTube link pending, maximum 6:00 |
-| Video 2 ‚Äî technical overview | YouTube link pending, maximum 10:00 |
-| Video 3 ‚Äî committee presentation opening with the live app | YouTube link pending, maximum 8:00 |
+| Video 1 — how I built it with AI | YouTube link pending, maximum 6:00 |
+| Video 2 — technical overview | YouTube link pending, maximum 10:00 |
+| Video 3 — committee presentation opening with the live app | YouTube link pending, maximum 8:00 |
 | Transcript files and access confirmation | Three corrected transcripts and logged-out access checks pending |
 
 Use Unlisted or Public videos with face on camera and transcripts enabled. Attach the matching Markdown files in Brightspace and preserve the submission receipt. Check the assignment header for the enforced deadline.
