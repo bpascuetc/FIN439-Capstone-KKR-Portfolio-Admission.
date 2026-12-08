@@ -12,11 +12,11 @@ The capstone adds 2% direct trial weight, maximum 1% of starting NAV issuer-only
 
 | Exchange | Contract and actual | Failure consequence and treatment |
 | --- | --- | --- |
-| Issuer ‚Üí admission | KKR common equity, USD/share, September 10 reference, Project 1 fee-and-carry version, named downside case. Divides equity value by economic shares before transfer | Reject a different ticker, date, unit, case or model version. An enterprise value in millions would be interpreted as per-share equity without the check |
-| Quote ‚Üí downside ratio and entry screen | Same USD/share reference and denominator, single archived price | Stale or mismatched price can approve both gates together. Same-date quote and share basis require fresh verification before any decision use |
-| ETF snapshot ‚Üí baseline grid | VTI/BND/SGOV ordering, September 30 estimate end, decimal monthly-derived annual measures and decimal weights, exact reserve identity | A swapped column changes the funding and reserve interpretation. Check labels and date, and use only the archived distribution |
-| Screen ‚Üí committee | 2% of starting NAV, same KKR price scenario across gates, no realized return or portfolio VaR | Treat as conditional research. 60/40 reference lacks eligible reserve. An otherwise passing entry screen would only reopen research |
-| Evidence ‚Üí generative review | Fixed facts E1‚ÄìE4, two existing IDs and one verification proposal, source check and disposition recorded by reviewer | Unaccepted or missing review holds the packet. Schema validation guards structure. Reviewer judges truth and independent confirmation |
+| Issuer → admission | KKR common equity, USD/share, September 10 reference, Project 1 fee-and-carry version, named downside case. Divides equity value by economic shares before transfer | Reject a different ticker, date, unit, case or model version. An enterprise value in millions would be interpreted as per-share equity without the check |
+| Quote → downside ratio and entry screen | Same USD/share reference and denominator, single archived price | Stale or mismatched price can approve both gates together. Same-date quote and share basis require fresh verification before any decision use |
+| ETF snapshot → baseline grid | VTI/BND/SGOV ordering, September 30 estimate end, decimal monthly-derived annual measures and decimal weights, exact reserve identity | A swapped column changes the funding and reserve interpretation. Check labels and date, and use only the archived distribution |
+| Screen → committee | 2% of starting NAV, same KKR price scenario across gates, no realized return or portfolio VaR | Treat as conditional research. 60/40 reference lacks eligible reserve. An otherwise passing entry screen would only reopen research |
+| Evidence → generative review | Fixed facts E1–E4, two existing IDs and one verification proposal, source check and disposition recorded by reviewer | Unaccepted or missing review holds the packet. Schema validation guards structure. Reviewer judges truth and independent confirmation |
 
 ## Failure budget
 
@@ -28,15 +28,15 @@ The capstone adds 2% direct trial weight, maximum 1% of starting NAV issuer-only
 
 ## Development evidence
 
-The saved baseline recalculates the downside to $27.2257467836 and reproduces the Project 2 30/0/70 grid candidate. An independent arithmetic check on rounded inputs gives 2% √ó (1 ‚àí 27.23/100.87) ‚âà 1.46% NAV. A mislabeled USD-million contract must fail before loss calculation. A known-answer synthetic case uses a reference of 100 and downside of 50, giving 1% NAV stress on 2% weight. This case is a unit check. See the executed [development log](../visible/development-checks.txt).
+The saved baseline recalculates the downside to $27.2257467836 and reproduces the Project 2 30/0/70 grid candidate. An independent arithmetic check on rounded inputs gives 2% × (1 − 27.23/100.87) ≈ 1.46% NAV. A mislabeled USD-million contract must fail before loss calculation. A known-answer synthetic case uses a reference of 100 and downside of 50, giving 1% NAV stress on 2% weight. This case is a unit check. See the executed [development log](../visible/development-checks.txt).
 
-**Executed cross-component test.** Run `python verify.py`. The valid issuer packet and ETF funding weight generate 1.4602% direct loss. The failure fixture overwrites the issuer reference date with the actual ETF period end (September 10 ‚Üí September 30), simulating a bad date join at the handoff. The portfolio consumer rejects the invalid packet before computing a loss or admission decision. The [executed log](../visible/cross-component-test.txt) records both outcomes. The separate downside WACC run is documented below.
+**Executed cross-component test.** Run `python verify.py`. The valid issuer packet and ETF funding weight generate 1.4602% direct loss. The failure fixture overwrites the issuer reference date with the actual ETF period end (September 10 → September 30), simulating a bad date join at the handoff. The portfolio consumer rejects the invalid packet before computing a loss or admission decision. The [executed log](../visible/cross-component-test.txt) records both outcomes. The separate downside WACC run is documented below.
 
-**Cross-component finding.** Both entry and loss screens consume the same KKR reference and downside. Verify the dependency directly in `admission()`: entry tests reference ‚â§ 0.8 √ó downside, and loss uses 0.02 √ó max(0, 1 ‚àí downside/reference). Their agreement is one valuation-dependent signal. The portfolio optimizer output does not corroborate the KKR value. The memo limits the claim to the direct issuer-only shock. A student source check remains due for the Studio 1 review.
+**Cross-component finding.** Both entry and loss screens consume the same KKR reference and downside. Verify the dependency directly in `admission()`: entry tests reference ≤ 0.8 × downside, and loss uses 0.02 × max(0, 1 − downside/reference). Their agreement is one valuation-dependent signal. The portfolio optimizer output does not corroborate the KKR value. The memo limits the claim to the direct issuer-only shock. A student source check remains due for the Studio 1 review.
 
-## WACC sensitivity ‚Äî Bernat Pascuet Cuesta's AI-assisted prep notes
+## WACC sensitivity — Bernat Pascuet Cuesta's AI-assisted prep notes
 
-I want to test a lower downside WACC to see whether KKR's modeled downside value per share rises enough to change the committee decision. The example I discussed is a decrease from 15% to 12% annual WACC, with 13% as a smaller sensitivity. Holding the other inputs fixed, I expect the modeled value per share to rise because a lower WACC increases the present value of future cash flows. At 3% terminal growth, the terminal capitalization multiple rises from 8.33√ó to 11.11√ó in the 12% example. That is about a 33% increase in the multiple.
+I want to test a lower downside WACC to see whether KKR's modeled downside value per share rises enough to change the committee decision. The example I discussed is a decrease from 15% to 12% annual WACC, with 13% as a smaller sensitivity. Holding the other inputs fixed, I expect the modeled value per share to rise because a lower WACC increases the present value of future cash flows. At 3% terminal growth, the terminal capitalization multiple rises from 8.33× to 11.11× in the 12% example. That is about a 33% increase in the multiple.
 
 At the same historical reference price, a higher downside value would reduce the modeled loss on the hypothetical 2% KKR position. If the reference price is at least 20% below the updated downside value, the direct stress loss is at most 1% of starting NAV, and VTI can fund the trial, I would reopen research review. A buy would require refreshed issuer evidence and a full-portfolio risk check. If the screen still fails, I would keep WATCH / DEFER.
 
@@ -44,7 +44,7 @@ OpenAI Codex transcribed and clarified these prep notes from our discussion. The
 
 ## Locked Changed-Input Record
 
-Bernat's [pre-run prediction](https://github.com/bpascuetc/FIN439-Capstone-KKR-Portfolio-Admission./blob/754484ac1de48bead22aa9bcc77e531794e6d0c8/docs/locked-prediction.md) was uploaded on December 3, 2026 at 16:26:31 UTC‚àí06:00. It predicted a 20‚Äì30% rise in downside value, a smaller trial loss and eligibility for research review when downside WACC fell from 15% to 12%. The original record discloses prior AI-assisted preparation and transcription. The commit verifies the recorded prediction preceded this run. AI-off authorship is unverified.
+Bernat's [pre-run prediction](https://github.com/bpascuetc/FIN439-Capstone-KKR-Portfolio-Admission./blob/754484ac1de48bead22aa9bcc77e531794e6d0c8/docs/locked-prediction.md) was uploaded on December 3, 2026 at 16:26:31 UTC−06:00. It predicted a 20–30% rise in downside value, a smaller trial loss and eligibility for research review when downside WACC fell from 15% to 12%. The original record discloses prior AI-assisted preparation and transcription. The commit verifies the recorded prediction preceded this run. AI-off authorship is unverified.
 
 Codex executed `python3 analysis.py --downside-wacc 0.12 > visible/locked-wacc-12.json` on December 8, 2026 at 21:18:15 UTC from uploaded revision `43537819e2402fc25f4e09b11313b3366f6aa52e`, using Python 3.12.3 and NumPy 2.4.4 on macOS 14.8.9 (x86_64). The [saved result](../visible/locked-wacc-12.json) changes only downside WACC. The [baseline](../visible/baseline.json) reproduced via `python3 verify.py`, and the shared-input rejection test passed.
 
@@ -55,11 +55,11 @@ Codex executed `python3 analysis.py --downside-wacc 0.12 > visible/locked-wacc-1
 | Loss as a share of starting portfolio NAV | 1.4602% | 1.3843% |
 | Historical entry ceiling | $21.78 | $24.84 |
 
-The first divergence was the size of the valuation uplift. It rose 14.06%, below both the predicted 20‚Äì30% range and Bernat's 15% falsification threshold. The trial loss fell as predicted and still exceeded the 1% budget. The $100.87 reference price also exceeded the $24.84 entry ceiling. VTI funding passed. The action stayed WATCH / DEFER at 0% direct KKR with no ETF reallocation, and system use stayed REVISE for research only.
+The first divergence was the size of the valuation uplift. It rose 14.06%, below both the predicted 20–30% range and Bernat's 15% falsification threshold. The trial loss fell as predicted and still exceeded the 1% budget. The $100.87 reference price also exceeded the $24.84 entry ceiling. VTI funding passed. The action stayed WATCH / DEFER at 0% direct KKR with no ETF reallocation, and system use stayed REVISE for research only.
 
 ## AI usage and review
 
-OpenAI Codex, December 3, 2026, helped with architecture, packaging, code. The prior model sources, arithmetic check, malformed input test and baseline reproduction are the checks used for the development draft. Bernat must document personal dispositions and sign-off. Exact product model version was not exposed in the authored artifacts.
+OpenAI Codex, December 3, 2026, helped with architecture, packaging, and code. The prior model sources, arithmetic check, malformed input test and baseline reproduction are the checks used for the development draft. Bernat must document personal dispositions and sign-off. Exact product model version was not exposed in the authored artifacts.
 
 Runtime component `ai_review.py:request_challenge()` sends the evidence prompt to Purdue GenAI Studio. The app applies `guard()` to both API and manual responses. It checks the JSON structure and evidence IDs. The reviewer checks the financial claim and records a disposition before exporting the review packet.
 
@@ -72,4 +72,5 @@ The response challenged whether a direct KKR stress could establish the incremen
 The development run locates the frozen JSON and starts the app in an isolated environment. A reviewer who receives only the README must still record their own environment, elapsed time, command, earliest failure, resolution and visible output path. The research packet remains **NO-GO/CLAIM WITHDRAWN for decision use** while the source refresh, reviewer cold run and publication checks are pending. No submission receipt or credential-free access has been evidenced.
 
 I am a student, not a financial professional. This document was prepared for FIN 43900 (AI Finance Applications, Purdue) as a class learning exercise. It is not professional investment research or financial advice. I used OpenAI Codex to help with research, analysis, calculations, and drafting. Any remaining errors are my own.
+
 
