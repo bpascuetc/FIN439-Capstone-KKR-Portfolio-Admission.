@@ -1,6 +1,6 @@
 # Capstone submission manifest
 
-The GitHub links point to the app, written materials and executed evidence used for recording. Pin the final delivery revision after the videos and transcripts are added. Video links, corrected transcripts and logged-out access checks are pending.
+The GitHub links point to the app, written materials and executed evidence used for recording. Pin the final delivery revision after the videos and transcripts are added. The three YouTube links and runtimes are listed below. Bernat confirmed that transcripts appear on the videos. Logged-out access checks remain unverified.
 
 | Item | Location or status |
 | --- | --- |
@@ -14,10 +14,10 @@ The GitHub links point to the app, written materials and executed evidence used 
 | Validation and AI record | [Validation record](https://github.com/bpascuetc/FIN439-Capstone-KKR-Portfolio-Admission./blob/main/docs/validation-and-ai-use.md) and [pre-run prediction](https://github.com/bpascuetc/FIN439-Capstone-KKR-Portfolio-Admission./blob/754484ac1de48bead22aa9bcc77e531794e6d0c8/docs/locked-prediction.md) |
 | AI component | [ai_review.py](https://github.com/bpascuetc/FIN439-Capstone-KKR-Portfolio-Admission./blob/main/ai_review.py), `request_challenge()` and `guard()`, with the [reviewed manual challenge export](https://github.com/bpascuetc/FIN439-Capstone-KKR-Portfolio-Admission./blob/main/visible/ai-challenge-record.json) |
 | Launch post draft | [Launch post](https://github.com/bpascuetc/FIN439-Capstone-KKR-Portfolio-Admission./blob/main/docs/launch-post.md) |
-| Video 1 — how I built it with AI | YouTube link pending, maximum 6:00 |
-| Video 2 — technical overview | YouTube link pending, maximum 10:00 |
-| Video 3 — committee presentation opening with the live app | YouTube link pending, maximum 8:00 |
-| Transcript files and access confirmation | Three corrected transcripts and logged-out access checks pending |
+| Video 1 — how I built it with AI | [How I built it with AI](https://youtu.be/Pd5zx5bN6BU) · 4:58 (maximum 6:00) |
+| Video 2 — technical overview | [Technical overview](https://youtu.be/djQ4W6NRsW4) · 6:30 (maximum 10:00) |
+| Video 3 — committee presentation opening with the live app | [Committee presentation](https://youtu.be/TUDsKABHzlQ) · 6:52 (maximum 8:00) |
+| Transcript files and access confirmation | YouTube transcripts confirmed by Bernat. Original DOCX exports are saved locally in `Videos to Submit/`. Logged-out access remains unverified. |
 
 Use Unlisted or Public videos with face on camera and transcripts enabled. Attach the matching Markdown files in Brightspace and preserve the submission receipt. Check the assignment header for the enforced deadline.
 
